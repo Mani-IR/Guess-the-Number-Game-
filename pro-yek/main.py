@@ -1,3 +1,6 @@
+'''
+Mani Ajorloo
+'''
 import random
 from colorama import Fore, Style, init
 init(autoreset=True)
@@ -51,6 +54,7 @@ while attempts < max_attempts:
 
 else:
     print(Fore.RED + f" forsat tamom shod ! adad dorost {rand} bod. ")
+
 
 
 
